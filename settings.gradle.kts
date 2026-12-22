@@ -1,4 +1,11 @@
-pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
-dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
-rootProject.name = "StockRadar"
-include(":app")
+Stock-intelligence-
+│
+├── app/
+│   └── build.gradle.kts
+│
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml
+│
+├── build.gradle.kts
+└── settings.gradle.kts
